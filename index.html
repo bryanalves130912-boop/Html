@@ -1,0 +1,212 @@
+<!DOCTYPE html>  <html lang="pt-br">  
+<head>  
+  <meta charset="UTF-8">  
+  <title>Calculadora</title>  
+</head>  
+<body>  <textarea id="visor" cols="50" rows="10" readonly></textarea>  <br><br>
+
+<button class="btn1" onclick="add('1')">1</button>
+<button class="btn2" onclick="add('2')">2</button>
+<button class="btn3" onclick="add('3')">3</button>
+
+<br>  <button class="btn4" onclick="add('4')">4</button>
+<button class="btn5" onclick="add('5')">5</button>
+<button class="btn6" onclick="add('6')">6</button>
+
+ <br>  <button class="btn7" onclick="add('7')">7</button>
+<button class="btn8" onclick="add('8')">8</button>
+<button class="btn9" onclick="add('9')">9</button>
+
+ <br>  <button class="btn0" onclick="add('0')">0</button>
+
+<Button class="btn000" onclick="add(','">,</Button>
+
+<button class="btn00" onclick="limpar()">C</button>
+
+<Button class="btn0000" onclick="somar()">=</Button>
+
+<button class="btn01" onclick="add('+')">+</button>
+
+<button class="btn011" onclick="add('-')">-</button>
+
+
+<style>  
+  .btn1 {  
+    background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn2 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn3 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn4 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn5 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn6 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;   
+}  
+  
+.btn7 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn8 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn9 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn0 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn000{  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn00 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn0000 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}  
+  
+.btn01 {  
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+} 
+
+
+.btn011 {
+  background: black;  
+  color: white;  
+  padding: 10px 26px;  
+  font-size: 50px;  
+  border-radius: 35px;  
+  border: none;  
+  margin: 10px;  
+}
+
+
+html,body {
+  background: gray;:
+}
+  
+</style>
+
+<script>
+  function add(valor) {
+    document.getElementById("visor").value += valor;
+  }
+
+  function limpar() {
+    document.getElementById("visor").value = "";
+  }
+
+  function somar() {
+    try {
+      document.getElementById("visor").value =
+        eval(document.getElementById("visor").value);
+    } catch (e) {
+      document.getElementById("visor").value = "Erro";
+    }
+  }
+</script>
+
+</body>  
+</html> 
